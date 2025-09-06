@@ -1,0 +1,23 @@
+{% extends 'core/base.html' %}
+{% load static %}
+{% block content %}
+<div class="mt-5">
+ <div class="text-center">
+  <img src="{% static 'core/images/my_image.jpg' %}" alt="ProfilePic" class="img-thumbnail" width="250px" height="150px">
+ </div>
+ <div class="mt-5 text-white mx-5 text-justify">
+  <h1 class="font-weight-bold st-font">Hello,</h1>
+  <div class="px-4" style="line-height:2rem;">
+   <p style="text-indent:100px;"> I am <b class="text-warning">Gyanendra Singh</b>, a results-driven <b>Python Backend Developer & Machine Learning Engineer</b> with 1.5 years of experience in building scalable, data-driven solutions for finance, e-commerce, and ride-sharing industries.
+   Currently, I work as a <b class="text-warning">Software Engineer at Techotd Solutions Pvt. Ltd.</b> where I design and deploy REST APIs, integrate Generative AI models, and build real-time analytics dashboards to drive business insights. My expertise lies in <b>Django, Flask, FastAPI, Docker, MySQL, MongoDB, Redis, and MLOps workflows</b>.</p>
+
+   <p>I specialize in <b>Machine Learning, Deep Learning, NLP, Computer Vision, and Generative AI (LLMs)</b>, with experience in deploying production-ready ML models and AI-powered chatbots. Alongside backend systems, I also develop <b>cross-platform mobile apps using Flutter & Dart</b>, delivering complete end-to-end solutions.</p>
+   <p>I earned my <b>B.Tech degree</b> in Computer Science from <b>Noida Institute of Engineering and Technology</b>, and I am passionate about solving real-world problems through AI-powered solutions, scalable architectures, and high-performance backend development.</p>
+  </div>
+ </div>
+ <div class="text-center">
+  <a href="{% url 'contact' %}" class="btn btn-outline-warning my-3 mr-5">Hire Me</a>
+  <a href="{% url 'contact' %}" class="btn btn-outline-info my-3">Contact</a>
+ </div>
+</div>
+{% endblock content %}
